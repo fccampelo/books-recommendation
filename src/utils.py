@@ -11,16 +11,16 @@ DATA_DIR = os.path.join(os.path.dirname(__file__), '..', 'data')
 def load_data():
     books = pd.read_csv(
         os.path.join(DATA_DIR, 'Books.csv'),
-        sep=';', encoding='latin-1', on_bad_lines='skip',
+        encoding='latin-1', on_bad_lines='skip',
         dtype={'Year-Of-Publication': str}
     )
     users = pd.read_csv(
         os.path.join(DATA_DIR, 'Users.csv'),
-        sep=';', encoding='latin-1', on_bad_lines='skip'
+        encoding='latin-1', on_bad_lines='skip'
     )
     ratings = pd.read_csv(
         os.path.join(DATA_DIR, 'Ratings.csv'),
-        sep=';', encoding='latin-1', on_bad_lines='skip'
+        encoding='latin-1', on_bad_lines='skip'
     )
     return books, users, ratings
 
